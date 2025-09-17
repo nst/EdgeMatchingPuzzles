@@ -1,0 +1,4 @@
+numpy
+pycairo
+imageio
+imageio-ffmpeg
