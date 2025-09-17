@@ -45,6 +45,6 @@ class TestVisualizerRendering(unittest.TestCase):
         filepath = f"assets/{filename}"
         rendered_hash = get_file_hash(filepath)
 
-        golden_hash = "19c074cffa552db31936b6284c0e840929f55755260a3ed52af13903b6904f81"
+        golden_hash = "5df820f0b192a986b8ed72bc2e7fef1ef7826996c188349636c38aa3ae6e4b6f"
         
         self.assertEqual(rendered_hash, golden_hash)

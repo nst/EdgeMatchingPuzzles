@@ -16,7 +16,7 @@ class TestGenerator(unittest.TestCase):
         generator = Generator(size=3, shape=4, num_colors=3, seed=0)
         puzzle, n = generator.generate_puzzle(max_solutions=6, max_attempts=10000)
         self.assertIsNotNone(puzzle, "Generator failed to create a puzzle with seed=0.")
-        expected_puzzle = "A-YYbr,B-BYRy,C-yBry,D-Byrr,E-rRbY,F-RBBr,G-RBrr,H-BYBb,I-bYyy"
+        expected_puzzle = "A-BBrg,B-RBGb,C-bRgb,D-Rbgg,E-gGrB,F-GRRg,G-GRgg,H-RBRr,I-rBbb"
         self.assertEqual(expected_puzzle, puzzle.puzzle_string())
 
     def test_square_puzzle_generation_3x3_4_colors(self):
@@ -25,7 +25,7 @@ class TestGenerator(unittest.TestCase):
         generator = Generator(size=3, shape=4, num_colors=4, seed=0)
         puzzle, n = generator.generate_puzzle(max_solutions=10, max_attempts=10000)
         self.assertIsNotNone(puzzle, "Generator failed to create a puzzle with seed=0.")
-        expected_puzzle = "A-YyUB,B-uRBY,C-UrUr,D-uRBr,E-bryr,F-uYYR,G-bBBu,H-Yurb,I-yYBU"
+        expected_puzzle = "A-BbYR,B-yGRB,C-YgYg,D-yGRg,E-rgbg,F-yBBG,G-rRRy,H-Bygr,I-bBRY"
         self.assertEqual(expected_puzzle, puzzle.puzzle_string())
 
     def test_triangle_puzzle_generation_3x3(self):
@@ -33,7 +33,7 @@ class TestGenerator(unittest.TestCase):
 
         puzzle, n = Generator(size=3, shape=3, num_colors=3, seed=42).generate_puzzle(max_solutions=250, max_attempts=10000)
         self.assertIsNotNone(puzzle, "Generator failed to create a puzzle")
-        expected_puzzle = "A-YYr,B-bbB,C-Byy,D-BrY,E-brY,F-BBR,G-RYr,H-rRy,I-BrY"
+        expected_puzzle = "A-BBg,B-rrR,C-Rbb,D-RgB,E-rgB,F-RRG,G-GBg,H-gGb,I-RgB"
         self.assertEqual(expected_puzzle, puzzle.puzzle_string())
 
     def test_square_puzzle_generation_4x4(self):
@@ -42,7 +42,7 @@ class TestGenerator(unittest.TestCase):
         generator = Generator(size=4, shape=4, num_colors=3, seed=0)
         puzzle, n = generator.generate_puzzle(max_solutions=50, max_attempts=-1)
         self.assertIsNotNone(puzzle, "Generator failed to create a puzzle")
-        expected_puzzle = "A-rbyr,B-rYYB,C-RbYy,D-RYyB,E-YRrR,F-yyrr,G-yBbY,H-YYyb,I-RRyY,J-RBBr,K-ByBb,L-YrbY,M-YyYy,N-bYyY,O-bRyy,P-BRRr"
+        expected_puzzle = "A-grbg,B-gBBR,C-GrBb,D-GBbR,E-BGgG,F-bbgg,G-bRrB,H-BBbr,I-GGbB,J-GRRg,K-RbRr,L-BgrB,M-BbBb,N-rBbB,O-rGbb,P-RGGg"
         self.assertEqual(expected_puzzle, puzzle.puzzle_string())
 
 if __name__ == '__main__':
