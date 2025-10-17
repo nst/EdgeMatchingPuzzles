@@ -92,8 +92,7 @@ class Visualizer(ABC):
                 total_pieces=total_pieces,
                 total_trials=solver.number_of_trials
             )
-            #if solver.number_of_trials > 8000:
-            #    frame_arrays.append(image_array)
+            frame_arrays.append(image_array)
 
         solver.callback = capture_frame
         solutions = solver.solve(max_solutions=1)
